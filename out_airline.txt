@@ -1,0 +1,29 @@
+Запит: SELECT * FROM `itstep-382618.airlines.airline_test`  ->  25976 рядків, 25 колонок
+
+колонка                                   n        r  R² лін.,% R² пол.3,%  кореляція з віком
+Customer Type                         25976    0.294       8.66      13.08  слабка
+Type of Travel                        25976    0.030       0.09       9.94  слабка
+Class                                 25976    0.140       1.96       6.99  слабка
+Online boarding                       25976    0.202       4.08       5.95  слабка
+satisfaction                          25976    0.122       1.48       5.84  слабка
+Seat comfort                          25976    0.155       2.39       3.64  дуже слабка
+Flight Distance                       25976    0.099       0.99       2.56  дуже слабка
+Inflight entertainment                25976    0.069       0.48       1.65  дуже слабка
+Leg room service                      25976    0.033       0.11       1.10  дуже слабка
+On-board service                      25976    0.055       0.30       1.04  дуже слабка
+Cleanliness                           25976    0.048       0.23       0.88  немає
+Departure_Arrival time convenient     25976    0.032       0.11       0.75  немає
+Inflight service                      25976   -0.059       0.35       0.58  немає
+Baggage handling                      25976   -0.050       0.25       0.41  немає
+Checkin service                       25976    0.025       0.06       0.33  немає
+Food and drink                        25976    0.024       0.06       0.31  немає
+Inflight wifi service                 25976    0.009       0.01       0.19  немає
+Ease of Online booking                25976    0.014       0.02       0.18  немає
+id                                    25976    0.010       0.01       0.11  немає
+Gender                                25976   -0.009       0.01       0.02  немає
+Gate location                         25976    0.003       0.00       0.01  немає
+Arrival Delay in Minutes              25893   -0.007       0.01       0.01  немає
+int64_field_0                         25976   -0.008       0.01       0.01  немає
+Departure Delay in Minutes            25976   -0.004       0.00       0.01  немає
+
+Графіки: airline_summary.png, airline_regressions.png
